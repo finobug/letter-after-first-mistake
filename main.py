@@ -4,15 +4,15 @@ import os
 import sys
 
 LETTER = (
-    "Hey. So the first one stings exactly like that: not the money, "
-    "mostly the replaying it at 3 a.m. Everyone who stays in this "
-    "market has a version of your trade; yours just arrived on "
-    "schedule. Keep the one lesson worth keeping: size every bet so "
-    "being wrong is boring, not life-changing, and never trade angry "
-    "to win it back tonight. Write down what happened while it is "
-    "honest, then close the app and eat something. You are not behind; "
-    "you are initiated. I will be here for the next one, smaller and "
-    "calmer."
+    "Hey. I heard about the 2 a.m. market buy and the red candle you "
+    "watched until sunrise. The money stings, but the replaying it "
+    "is worse, and everyone who stays in this market has a version "
+    "of that night; yours just arrived on schedule. Keep the one "
+    "lesson worth keeping: size every bet so being wrong is boring, "
+    "not life-changing. That is the whole craft; the rest is "
+    "weather. Close the app, eat something, sleep. You are not "
+    "behind; you are initiated. I will be here for the next one, "
+    "smaller and calmer."
 )
 
 
